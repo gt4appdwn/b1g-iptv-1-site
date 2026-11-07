@@ -80,7 +80,7 @@
             --brand-r: 240;
             --brand-g: 66;
             --brand-b: 66;
-            font-family: 'Plus Jakarta Sans', -apple-system, sans-serif !important;
+            font-family: 'Inter', -apple-system, sans-serif !important;
         }
         /* Header & Logo Pure SVG Mark */
         .logo-icon {
@@ -468,11 +468,38 @@
         :root { --accent: #f04242; }
     </style>
     
+<style id="promo-style">
+:root { --promo-h: 42px; --promo-bg: #ce3939; }
+.promo-bar { position: sticky; top: 0; z-index: 101; height: var(--promo-h); display: flex; align-items: center; justify-content: center; gap: 14px; padding: 0 14px; box-sizing: border-box; background: var(--promo-bg); color: #fff; font-size: 14px; line-height: 1; white-space: nowrap; }
+.promo-bar-name { font-weight: 800; letter-spacing: .02em; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.promo-bar-sep { opacity: .6; }
+.promo-bar-deal { font-weight: 800; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.promo-bar-note { opacity: .85; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.promo-bar-cta { flex-shrink: 0; display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 6px; background: #fff; color: #08080a !important; font-size: 13px; font-weight: 700; text-decoration: none; }
+.site-header { top: var(--promo-h); }
+section[id] { scroll-margin-top: calc(90px + var(--promo-h)); }
+.plan-old-price { color: #9aa0ab; font-size: 1.2rem; font-weight: 500; letter-spacing: 0; text-decoration: line-through; line-height: 1.2; margin-right: 10px; }
+.multi-plan-price-row .plan-old-price { margin: 0 0 0 8px; font-size: .9rem; }
+#summary-old-price { display: block; margin: 2px 0 0; font-size: 1rem; }
+@media (max-width: 640px) {
+  .promo-bar { gap: 10px; padding: 0 10px; font-size: 13px; }
+  .promo-bar-cta { height: 26px; padding: 0 10px; font-size: 12px; }
+}
+@media (max-width: 480px) { .promo-bar-note { display: none; } }
+@media (max-width: 350px) { .promo-bar-sep { display: none; } .promo-bar { gap: 8px; padding: 0 8px; } }
+</style>
 <style id="contrast-fix">:root{--accent-ink:#f15151}.btn-primary,.btn-card-primary,.reseller-btn{background:#ce3939 !important;border-color:#ce3939 !important}.support-wa-btn,.install-wa-btn{background:#15803d !important}.support-wa-btn:hover,.install-wa-btn:hover{background:#166534 !important}.pricing-toggle-tab.active .pricing-toggle-icon,.pricing-toggle-tab.active .pricing-toggle-title,.pricing-toggle-tab.active .pricing-toggle-sub,.popular-badge-top,.plan-badge-top,.plan-card-btn.solid-featured-btn,.mockup-submit-btn,.multi-step-num,.multi-plan-badge-pill.popular-tag{color:#05070a !important}</style>
 <script>window.TVKIX_SITE = {"brand":"B1G IPTV","domain":"b1giptv.org","accent":"#f04242","rgb":"240, 66, 66","dark":"#ca3737","hover":"#dd3d3d","mail":"YjFnaXB0djFAdHZraXguY29t"};</script>
     <script src="https://tvkix.com/sat-modal.js" defer></script>
 </head>
 <body style="background-color:#08080a;">
+<div id="promo-bar" class="promo-bar" role="region" aria-label="Black Friday offer" data-nosnippet>
+<span class="promo-bar-name">BLACK FRIDAY ›</span>
+<span class="promo-bar-sep">|</span>
+<span class="promo-bar-deal">Up to 50% OFF</span>
+<span class="promo-bar-note">Don't miss out</span>
+<a class="promo-bar-cta" href="./#pricing">Claim deal</a>
+</div><!--promo-bar-->
 
   <!-- =========================================================================
        HEADER
@@ -482,20 +509,20 @@
       <a href="./" class="brand-logo">
         <span class="logo-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
   <defs>
-    <linearGradient id="iconGrad_mr5736" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="iconGrad_6jnunz" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f04242"/>
       <stop offset="100%" stop-color="#f04242"/>
     </linearGradient>
   </defs>
-  <rect width="100" height="100" rx="24" fill="url(#iconGrad_mr5736)"/>
+  <rect width="100" height="100" rx="24" fill="url(#iconGrad_6jnunz)"/>
   <defs>
-    <mask id="iconCut_mr5736">
+    <mask id="iconCut_6jnunz">
       <rect width="100" height="100" fill="#ffffff"/>
       <path d="M 73.5 46 L 96 59 L 73.5 72 Z" fill="#000000" stroke="#000000" stroke-width="18.5" stroke-linejoin="round" stroke-linecap="round"/>
     </mask>
   </defs>
   <path d="M 31 10 L 49.5 29 L 69 10" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="10" y="29" width="69" height="57" rx="14" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" mask="url(#iconCut_mr5736)"/>
+  <rect x="10" y="29" width="69" height="57" rx="14" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" mask="url(#iconCut_6jnunz)"/>
   <path d="M 73.5 46 L 96 59 L 73.5 72 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
   <g class="icon-letter" data-letter="B" fill="#ffffff" transform="translate(28.094 74.39) scale(0.04400 -0.04400)"><path transform="translate(0 0)" d="M66 0V745H381Q458 745 513 719Q568 693 597 644.5Q626 596 626 527Q626 478 599 433.5Q572 389 510 359V435Q569 412 601 380Q633 348 645 310.5Q657 273 657 232Q657 122 584 61Q511 0 381 0ZM221 135H399Q446 135 474 162Q502 189 502 232Q502 276 474 303Q446 330 399 330H221ZM221 465H392Q428 465 449.5 485.5Q471 506 471 540Q471 574 449.5 594.5Q428 615 392 615H221Z"/></g>
 </svg></span>
@@ -616,20 +643,20 @@
           <a href="./" class="brand-logo">
             <span class="logo-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
   <defs>
-    <linearGradient id="iconGrad_mr5736" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="iconGrad_6jnunz" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f04242"/>
       <stop offset="100%" stop-color="#f04242"/>
     </linearGradient>
   </defs>
-  <rect width="100" height="100" rx="24" fill="url(#iconGrad_mr5736)"/>
+  <rect width="100" height="100" rx="24" fill="url(#iconGrad_6jnunz)"/>
   <defs>
-    <mask id="iconCut_mr5736">
+    <mask id="iconCut_6jnunz">
       <rect width="100" height="100" fill="#ffffff"/>
       <path d="M 73.5 46 L 96 59 L 73.5 72 Z" fill="#000000" stroke="#000000" stroke-width="18.5" stroke-linejoin="round" stroke-linecap="round"/>
     </mask>
   </defs>
   <path d="M 31 10 L 49.5 29 L 69 10" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="10" y="29" width="69" height="57" rx="14" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" mask="url(#iconCut_mr5736)"/>
+  <rect x="10" y="29" width="69" height="57" rx="14" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" mask="url(#iconCut_6jnunz)"/>
   <path d="M 73.5 46 L 96 59 L 73.5 72 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
   <g class="icon-letter" data-letter="B" fill="#ffffff" transform="translate(28.094 74.39) scale(0.04400 -0.04400)"><path transform="translate(0 0)" d="M66 0V745H381Q458 745 513 719Q568 693 597 644.5Q626 596 626 527Q626 478 599 433.5Q572 389 510 359V435Q569 412 601 380Q633 348 645 310.5Q657 273 657 232Q657 122 584 61Q511 0 381 0ZM221 135H399Q446 135 474 162Q502 189 502 232Q502 276 474 303Q446 330 399 330H221ZM221 465H392Q428 465 449.5 485.5Q471 506 471 540Q471 574 449.5 594.5Q428 615 392 615H221Z"/></g>
 </svg></span>
